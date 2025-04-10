@@ -17,7 +17,7 @@ http://localhost:8080/api/auth/send-code?email=youremail@abc.com
 |-------|------------------------|
 | `email `| youremail@abc.com      |
 
-**응답**:
+**Response**:
 
 - ✅ 200 OK:
 ```json
@@ -53,7 +53,7 @@ http://localhost:8080/api/auth/verify-code?email=youremail@abc.com&code=F0BF61
 | `email `| youremail@abc.com      |
 | `code ` | F0BF61                 |
 
-**응답**:
+**Response**:
 
 - ✅ 200 OK:
 ```json
