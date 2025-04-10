@@ -1,4 +1,4 @@
-# 👤 Signup API (회원가입 API)
+# 👤 SignUp API (회원가입 API)
 
 ## 🔹 POST /auth/signup
 
