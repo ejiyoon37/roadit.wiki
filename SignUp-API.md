@@ -37,43 +37,24 @@ Content-Type: application/json
 - ✅ 200 OK:
 ```json
 {
-  "message": "회원가입이 완료되었습니다.",
-  "userId": 1
+    "success": true,
+    "data": {
+        "message": "회원가입이 완료되었습니다.",
+        "userId": 3
+    },
+    "error": null
 }
 ```
 
 - ❌ 400 Bad Request:
 ```json
 {
-  "error": "HttpMessageNotReadableException",
-  "message": "Cannot deserialize value of type ..."
-}
-```
-
-- ❌ 400 Bad Request:
-```json
-{
-  "email": "유효한 이메일 주소를 입력해주세요",
-  "nickname": "닉네임은 필수입니다"
-}
-// 필드별 메시지가 "필드명": "에러 메시지" 형태로 반환됩니다.
-```
-
-
-
-- ❌ 500 INTERNAL_SERVER_ERROR:
-```json
-{
-  "error": "DuplicateEmailException",
-  "message": "이미 사용 중인 이메일입니다."
-}
-```
-
-- ❌ 500 INTERNAL_SERVER_ERROR:
-```json
-{
-  "error": "DuplicateNicknameException",
-  "message": "이미 사용 중인 닉네임입니다."
+    "success": false,
+    "data": null,
+    "error": {
+        "message": "이미 사용 중인 로그인 ID입니다.",
+        "type": "DuplicateLoginIdException"
+    }
 }
 ```
 
