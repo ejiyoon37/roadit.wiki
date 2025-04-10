@@ -22,14 +22,23 @@ http://localhost:8080/api/auth/send-code?email=youremail@abc.com
 - ✅ 200 OK:
 ```json
 {
-  "success": true
+    "success": true,
+    "data": {
+        "message": "인증번호가 전송되었습니다."
+    },
+    "error": null
 }
 ```
 
 - ❌ 400 Bad Request:
 ```json
 {
-  "success": false
+    "success": false,
+    "data": null,
+    "error": {
+        "message": "인증번호 전송에 실패했습니다.",
+        "type": "RuntimeException"
+    }
 }
 ```
 
@@ -58,14 +67,23 @@ http://localhost:8080/api/auth/verify-code?email=youremail@abc.com&code=F0BF61
 - ✅ 200 OK:
 ```json
 {
-  "success": true
+    "success": true,
+    "data": {
+        "message": "인증이 완료되었습니다."
+    },
+    "error": null
 }
 ```
 
 - ❌ 400 Bad Request:
 ```json
 {
-  "success": false
+    "success": false,
+    "data": null,
+    "error": {
+        "message": "인증번호가 일치하지 않습니다.",
+        "type": "InvalidVerificationCode"
+    }
 }
 ```
 
