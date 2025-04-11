@@ -1,6 +1,6 @@
 # 📧 Email Verification API (이메일 인증 API)
 
-## 🔹 POST /api/auth/send-code
+## 🔹 POST /api/email/send-code
 
 `email` 파라미터로 6자리 인증번호를 전송합니다.
 
@@ -44,7 +44,7 @@ http://localhost:8080/api/auth/send-code?email=youremail@abc.com
 
 ---
 
-## 🔹 POST /api/auth/verify-code
+## 🔹 POST /api/email/verify-code
 
 `email` 과 함께 입력된 `code`가 일치하는지 확인합니다.
 
