@@ -4,4 +4,4 @@
 
 - [Email Verification](https://github.com/ejiyoon37/roadit/wiki/Email-Verification-API)
 - [SignUp API](https://github.com/ejiyoon37/roadit/wiki/SignUp-API)
-- [Reset Password API](https://github.com/ejiyoon37/roadit/wiki/Reset-Password-API)
+- [Reset & Change Password API](https://github.com/ejiyoon37/roadit/wiki/Reset-&-Change-Password-API)
