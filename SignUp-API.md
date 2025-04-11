@@ -1,6 +1,6 @@
 # 👤 SignUp API (회원가입 API)
 
-## 🔹 POST /auth/signup
+## 🔹 POST /api/auth/signup
 
 사용자 회원가입을 수행합니다. 이메일 인증은 회원가입 이후에 진행합니다.
 
