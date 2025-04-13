@@ -5,3 +5,5 @@
 - [Email Verification](https://github.com/ejiyoon37/roadit/wiki/Email-Verification-API)
 - [SignUp API](https://github.com/ejiyoon37/roadit/wiki/SignUp-API)
 - [Reset & Change Password API](https://github.com/ejiyoon37/roadit/wiki/Reset-&-Change-Password-API)
+- [Google Login API](https://github.com/ejiyoon37/roadit/wiki/Google-Login-API)
+- [Roadit Login API](https://github.com/ejiyoon37/roadit/wiki/Roadit--Login-API)
