@@ -1,7 +1,7 @@
-### 🔐 Refresh Token API (액세스 토큰 재발금)
+### 🔐 Refresh Token API (액세스 토큰 재발급)
 
 🔹 **POST** `/api/auth/refresh`  
-클라이언트가 유효한 **Refresh Token**을 전달하면, 새로운 **Access Token**과 **Refresh Token**을 발금합니다.
+클라이언트가 유효한 **Refresh Token**을 전달하면, 새로운 **Access Token**과 **Refresh Token**을 발급합니다.
 
 ---
 
