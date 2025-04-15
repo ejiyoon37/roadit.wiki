@@ -21,7 +21,7 @@ POST http://localhost:8080/api/auth/refresh
 
 | Field        | Type   | Required | Description                     |
 |--------------|--------|----------|---------------------------------|
-| refreshToken | String | ✅       | 기존에 발금받은 Refresh Token  |
+| refreshToken | String | ✅       | 기존에 발급받은 Refresh Token  |
 
 ---
 
