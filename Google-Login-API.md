@@ -56,16 +56,8 @@ POST http://localhost:8080/api/login/google
 }
 ```
 
-| Field        | Type   | Description                        |
-|--------------|--------|------------------------------------|
-| accessToken  | String | 서버에서 발급한 JWT Access Token   |
-| refreshToken | String | 서버에서 발급한 JWT Refresh Token  |
-| userId       | Long   | 로그인된 사용자 ID                 |
-
----
-
-#### 🔸 실패 (400 Bad Request)
  - 유효하지 않은 토큰
+
 // html 반환이 이루어질수도 있습니다.
 ```json
 
@@ -79,6 +71,16 @@ POST http://localhost:8080/api/login/google
 }
 
 ```
+
+| Field        | Type   | Description                        |
+|--------------|--------|------------------------------------|
+| accessToken  | String | 서버에서 발급한 JWT Access Token   |
+| refreshToken | String | 서버에서 발급한 JWT Refresh Token  |
+| userId       | Long   | 로그인된 사용자 ID                 |
+
+---
+
+#### 🔸 실패 (400 Bad Request)
 
 - 기타 파싱 실패 또는 서버 오류 시
 
