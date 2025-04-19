@@ -64,24 +64,32 @@ POST http://localhost:8080/api/login/google
 
 ---
 
-#### 🔸 실패 (400 Bad Request) - 유효하지 않은 토큰
-
+#### 🔸 실패 (400 Bad Request)
+ - 유효하지 않은 토큰
+// html 반환이 이루어질수도 있습니다.
 ```json
+
 {
   "success": false,
   "data": null,
   "error": {
-    "message": "Google token error: Invalid Credentials",
+    "message": "유효하지 않은 Google access token입니다.",
     "type": "IllegalArgumentException"
   }
 }
+
 ```
 
-| Field   | Description                             |
-|---------|-----------------------------------------|
-| message | 오류에 대한 설명                         |
-| type    | 예제 타입 (`IllegalArgumentException`)   |
+- 기타 파싱 실패 또는 서버 오류 시
 
+{
+  "success": false,
+  "data": null,
+  "error": {
+    "message": "Google 응답을 파싱하는 데 실패했습니다.",
+    "type": "RuntimeException"
+  }
+}
 
 ---
 💡 테스트용 Google OAuth Access Token 발급 방법
