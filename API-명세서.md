@@ -10,3 +10,4 @@
 - [Refresh Token API](https://github.com/ejiyoon37/roadit/wiki/Refresh-Token-API)
 - [Logout-API](https://github.com/ejiyoon37/roadit/wiki/Logout-API)
 - [Admin ExplorePost API](https://github.com/ejiyoon37/roadit/wiki/Admin-ExplorePost-API)
+- [User ExplorePost API](https://github.com/ejiyoon37/roadit/wiki/User-ExplorePost-API)
