@@ -9,3 +9,4 @@
 - [Roadit Login API](https://github.com/ejiyoon37/roadit/wiki/Roadit--Login-API)
 - [Refresh Token API](https://github.com/ejiyoon37/roadit/wiki/Refresh-Token-API)
 - [Logout-API](https://github.com/ejiyoon37/roadit/wiki/Logout-API)
+- [Admin ExplorePost API](https://github.com/ejiyoon37/roadit/wiki/Admin-ExplorePost-API)
