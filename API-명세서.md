@@ -11,3 +11,4 @@
 - [Logout-API](https://github.com/ejiyoon37/roadit/wiki/Logout-API)
 - [Admin ExplorePost API](https://github.com/ejiyoon37/roadit/wiki/Admin-ExplorePost-API)
 - [User ExplorePost API](https://github.com/ejiyoon37/roadit/wiki/User-ExplorePost-API)
+- [Image Upload API](https://github.com/ejiyoon37/roadit/wiki/Image-Upload-API)
